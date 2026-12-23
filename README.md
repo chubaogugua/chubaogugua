@@ -4,7 +4,7 @@ I am a data analyst and software developer in Manchester, UK. I turn messy data 
 
 I have worked with data since 2012, in business and in health and social care. I have a First Class degree in Computing for Business from the University of East London.
 
-**[See my portfolio](https://chubaogugua.github.io/)** · [LinkedIn](https://www.linkedin.com/in/chuba-ogugua-1a5867368) · [Email](mailto:Chubaaogugua@gmail.com)
+**[See my portfolio](https://chubaogugua.github.io/)** · [LinkedIn](https://www.linkedin.com/in/chubaogugua/) · [Email](mailto:Chubaaogugua@gmail.com)
 
 ## Projects
 
